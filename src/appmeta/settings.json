@@ -1,0 +1,29 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "location": {
+      "label": "Place",
+      "description": "The garden's place. Auto asks a keyless service where the bar is, and falls back to a labelled demo place.",
+      "type": "geolocation",
+      "default": { "mode": "auto", "name": "Auto" }
+    },
+    "what": {
+      "label": "What grows",
+      "description": "Pots dry fastest; a lawn holds the most water.",
+      "type": "enum",
+      "default": "pots",
+      "options": [
+        { "value": "pots", "label": "Balcony pots" },
+        { "value": "bed", "label": "Garden bed" },
+        { "value": "lawn", "label": "Lawn" }
+      ]
+    },
+    "remind": {
+      "label": "Light when it needs water",
+      "description": "After 17:00, the LED blinks once when the plant reaches WATER TONIGHT.",
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

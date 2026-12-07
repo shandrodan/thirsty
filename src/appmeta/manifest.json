@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.shandrodan.thirsty",
+  "name": "Thirsty",
+  "version": "0.1.0",
+  "api_version": "27.14.0",
+  "description": "A pot plant that wilts as the soil dries, from the weather",
+  "author": "shandrodan",
+  "heap_size_kib": 512
+}
